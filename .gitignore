@@ -1,0 +1,11 @@
+
+my_env/
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.ipynb_checkpoints/
+chroma_db/
+*.pdf
+*.tar.gz
